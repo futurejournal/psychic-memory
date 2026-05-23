@@ -1,0 +1,7 @@
+<svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="30" cy="30" r="28" stroke="#c8a96e" stroke-width="2" fill="#1a1208"/>
+  <circle cx="30" cy="30" r="22" stroke="#c8a96e" stroke-width="0.5" fill="none"/>
+  <text x="30" y="26" text-anchor="middle" fill="#c8a96e" font-size="7" font-family="Georgia" letter-spacing="2">FUTURE</text>
+  <text x="30" y="36" text-anchor="middle" fill="#c8a96e" font-size="7" font-family="Georgia" letter-spacing="2">JOURNAL</text>
+  <circle cx="30" cy="30" r="3" fill="#c8a96e" opacity="0.4"/>
+</svg>
